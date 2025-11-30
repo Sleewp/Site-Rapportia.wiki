@@ -1,6 +1,4 @@
-# Home
 
----
 
 ## Grupo 3 - Rapportia (Documentação do site):
 
