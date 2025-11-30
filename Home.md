@@ -11,7 +11,7 @@
 
 ---
 
-# **Resumo do Projeto – Site Rapportia Games**
+## **Resumo do Projeto – Site Rapportia Games**
 
 Este projeto consiste no **site oficial da Rapportia Games**, uma desenvolvedora indie brasileira formada por estudantes do ensino médio.  
 O objetivo do site é apresentar a empresa, sua equipe, seus jogos e suas parcerias, além de oferecer um canal direto de contato com o público.
