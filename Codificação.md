@@ -5,7 +5,7 @@ Esta página explica **todo o HTML, CSS e JavaScript** do site Rapportia Games, 
 
 ---
 
-# 🧱 **1. HTML**
+# **1. HTML**
 
 ## 🔹 **1.1 HEAD – Metadados e Importações**
 
@@ -170,7 +170,7 @@ Esta página explica **todo o HTML, CSS e JavaScript** do site Rapportia Games, 
 </footer>
 ```
 
-# 🎨 **2. CSS – Arquivo Comentado Linha por Linha**
+# **2. CSS – Arquivo Comentado Linha por Linha**
 
 ```css
 /* ====== RESET E CONFIGURAÇÕES INICIAIS ====== */
@@ -259,7 +259,7 @@ header {
 }
 ```
 
-# ⚙️ **3. JavaScript**
+# **3. JavaScript**
 
 ##🔹 **3.1 Menu Hamburguer**
 
