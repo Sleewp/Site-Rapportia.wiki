@@ -7,7 +7,7 @@ Esta página explica **todo o HTML, CSS e JavaScript** do site Rapportia Games, 
 
 # **1. HTML**
 
-## 🔹 **1.1 HEAD – Metadados e Importações**
+## **1.1 HEAD – Metadados e Importações**
 
 ```html
 <head>
@@ -26,7 +26,7 @@ Esta página explica **todo o HTML, CSS e JavaScript** do site Rapportia Games, 
 </head>
 ```
 
-## 🔹 **1.2 HEADER – Logo, Menu e Botão Hamburguer**
+## **1.2 HEADER – Logo, Menu e Botão Hamburguer**
 
 ```html
 <header id="home"> <!-- Define o topo da página -->
@@ -50,7 +50,7 @@ Esta página explica **todo o HTML, CSS e JavaScript** do site Rapportia Games, 
 </header>
 ```
 
-## 🔹 **1.3 CARROSSEL – Slider de Imagens**
+## **1.3 CARROSSEL – Slider de Imagens**
 
 ```html
 <section id="carrossel"> <!-- Seção do carrossel -->
@@ -76,7 +76,7 @@ Esta página explica **todo o HTML, CSS e JavaScript** do site Rapportia Games, 
 </section>
 ```
 
-##🔹 **1.4 SOBRE NÓS – Texto Institucional**
+## **1.4 SOBRE NÓS – Texto Institucional**
 
 ```html
 <section id="sobre"> <!-- Seção Sobre Nós -->
@@ -89,7 +89,7 @@ Esta página explica **todo o HTML, CSS e JavaScript** do site Rapportia Games, 
 </section>
 ```
 
-##🔹 **1.5 EQUIPE – Cards dos Integrantes**
+## **1.5 EQUIPE – Cards dos Integrantes**
 
 ```html
 <section id="equipe"> <!-- Seção da equipe -->
@@ -110,7 +110,7 @@ Esta página explica **todo o HTML, CSS e JavaScript** do site Rapportia Games, 
 </section>
 ```
 
-##🔹 **1.6 JOGO – Card com Trailer**
+## **1.6 JOGO – Card com Trailer**
 
 ```html
 <section id="jogo"> <!-- Seção de jogos -->
@@ -126,7 +126,7 @@ Esta página explica **todo o HTML, CSS e JavaScript** do site Rapportia Games, 
 </section>
 ```
 
-##🔹 **1.7 PARCEIROS – Logos das Entidades Parceiras**
+## **1.7 PARCEIROS – Logos das Entidades Parceiras**
 
 ```html
 <section id="parceria"> <!-- Seção de parcerias -->
@@ -141,7 +141,7 @@ Esta página explica **todo o HTML, CSS e JavaScript** do site Rapportia Games, 
 </section>
 ```
 
-##🔹 **1.8 CONTATO – Formulário com Confirmação**
+## **1.8 CONTATO – Formulário com Confirmação**
 
 ```html
 <section id="contato"> <!-- Seção Contato -->
@@ -159,7 +159,7 @@ Esta página explica **todo o HTML, CSS e JavaScript** do site Rapportia Games, 
 </section>
 ```
 
-##🔹 **1.9 FOOTER – Rodapé**
+## **1.9 FOOTER – Rodapé**
 
 ```html
 <footer> <!-- Início do rodapé -->
@@ -261,7 +261,7 @@ header {
 
 # **3. JavaScript**
 
-##🔹 **3.1 Menu Hamburguer**
+## **3.1 Menu Hamburguer**
 
 ```js
 const btn = document.getElementById("hamburguer"); 
@@ -277,7 +277,7 @@ btn.addEventListener("click", () => {
 });
 ```
 
-##🔹 **3.2 Carrossel – Autoplay + Navegação**
+## **3.2 Carrossel – Autoplay + Navegação**
 
 ```js
 let indice = 0; 
@@ -309,7 +309,7 @@ setInterval(() => {
 }, 4000);
 ```
 
-##🔹 **3.3 Formulário – Mensagem de Confirmação**
+## **3.3 Formulário – Mensagem de Confirmação**
 
 ```js
 const form = document.getElementById("form"); 
