@@ -61,5 +61,4 @@ O site funciona como:
 
 
 ## Tópicos da Wiki:
-
-
+1. [Codificação](https://github.com/Sleewp/Site-Rapportia/wiki/Codifica%C3%A7%C3%A3o)<br>
